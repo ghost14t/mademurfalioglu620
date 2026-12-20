@@ -83,6 +83,12 @@ php artisan test
 
 ---
 
-## 6. Proje Süreci ve Özellik Listesi
+## 6. Yapılış Adımları (Kısa Özet)
 
-Temel projeden çıkarılan özellik listesi, rol hiyerarşisi ve eklenen tüm ek özelliklerin detaylı açıklamaları [PROJE-SURECI.md](PROJE-SURECI.md) dosyasında yer almaktadır.
+1. **Temel Proje & Ortam:** `blogornek11b` incelendi, proje `mademurfalioglu620` olarak yapılandırıldı, PHP 8.3 + MySQL (`mademurfalioglu`) ile kuruldu.
+2. **Veritabanı & İçerik:** Gezi Bilgi Kartı, Okuma Listesi, Etkinlik Günlüğü, Konu Önerileri, Yasaklı Kelimeler ve Paylaşım Sayacı için 6 yeni migration + 15 özgün Türkçe gezi yazısı (Seeder) eklendi.
+3. **Özgün Tasarım & Animasyon:** Eski tema tamamen kaldırıldı; Apple/kurumsal tarzda ön yüz, giriş/kayıt ekranları ve uyumlu Admin Paneli, 3D scroll vitrin, 3D tilt/spotlight kartlar ve 3'lü tema seçici (Açık/Koyu/Sepya) tasarlandı.
+4. **Ek Özellikler:** Okuma araçları (süre, TOC, ilerleme çubuğu, odak modu, sesli dinle, PDF, kod kopyala), canlı arama, etiket bulutu, arşiv, 7 günlük trendler, konu önerme, Chart.js grafikleri, CSV & SQL yedekleme, KVKK/hesap veri yönetimi, RSS, REST API, bakım modu ve push bildirimi eklendi.
+5. **Test & Yayın:** Saf UTF-8 `mademurfalioglu.sql` yedeği temiz veritabanında içe aktarma testiyle doğrulandı, `php artisan test` (9/9) çalıştırıldı ve GitHub'da yayınlandı.
+
+> Detaylı süreç ve rol hiyerarşisi için: [PROJE-SURECI.md](PROJE-SURECI.md)
