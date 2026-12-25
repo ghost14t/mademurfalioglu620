@@ -43,21 +43,22 @@ npm run dev
 php artisan serve
 ```
 
-> **WAMP Server ile çalıştırma:** Proje klasörü `C:\wamp64\www\mademurfalioglu` dizinindedir. WAMP Apache açıkken tarayıcıdan `http://localhost/mademurfalioglu/public` (veya VirtualHost üzerinden) erişebilirsiniz.
+> **WAMP Server ile çalıştırma:** Proje klasörü `C:\wamp64\www\mademurfalioglu620` dizinindedir. WAMP Apache açıkken tarayıcıdan `http://localhost/mademurfalioglu620/public` (veya VirtualHost üzerinden) erişebilirsiniz.
 
 ---
 
-## 3. Demo Giriş Bilgileri
+## 3. Hazır Giriş Bilgileri (Yönetici / Editör / Kullanıcı)
 
-`php artisan migrate --seed` komutu aşağıdaki hazır hesapları oluşturur (tümünün şifresi **`password`**):
+`php artisan migrate --seed` (veya `mademurfalioglu.sql` içe aktarımı) ile aşağıdaki 3 rol için hazır hesaplar oluşturulur:
 
-| Rol | Ad Soyad | E-posta | Şifre |
+| Rol | Kullanıcı Adı / Ad Soyad | E-posta | Şifre |
 | --- | --- | --- | --- |
-| **Yönetici** | M. Adem Urfalıoğlu | `admin@pusulagezi.test` | `password` |
+| **Admin (Yönetici)** | M. Adem Urfalıoğlu | `admin@pusulagezi.test` | `password` |
 | **Editör** | Zeynep Karaca (Editör) | `editor@pusulagezi.test` | `password` |
-| **Kullanıcı** | Kerem Yılmaz (Okur) | `okur@pusulagezi.test` | `password` |
+| **Kullanıcı (Okur)** | Kerem Yılmaz (Okur) | `okur@pusulagezi.test` | `password` |
 
-- **Yönetim Paneli:** `/admin/dashboard`
+- **Giriş Sayfası:** `/login`
+- **Yönetim Paneli (Admin & Editör):** `/admin/dashboard`
 - **Bakım Modu Yönetici Geçiş Adresi:** `/pusula-admin` (Bakım modu açıkken tarayıcıya yönetici çerezi tanımlar)
 
 ---
