@@ -757,7 +757,7 @@ pre code { background: transparent; color: inherit; padding: 0; }
 .pagination-pages { display: flex; flex-wrap: wrap; gap: .35rem; }
 
 /* Apple Kurumsal Split-Screen Auth */
-.auth-body { margin: 0; min-height: 100vh; background: var(--surface-soft); }
+.auth-body { margin: 0; min-height: 100vh; background: var(--surface-soft); color: var(--ink); }
 .auth-shell { min-height: 100vh; display: grid; grid-template-columns: 1fr 1fr; }
 .auth-visual {
     display: flex; flex-direction: column; justify-content: space-between; padding: 2.75rem 3.25rem;
@@ -774,13 +774,17 @@ pre code { background: transparent; color: inherit; padding: 0; }
 .auth-perks { display: flex; flex-wrap: wrap; gap: .55rem; }
 .auth-perks span { padding: .38rem .85rem; border-radius: 999px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.1); font-size: .8rem; font-weight: 500; }
 .auth-visual-foot { font-size: .8rem; color: #6e6e73; }
-.auth-panel { display: grid; place-items: center; padding: 2rem; }
+.auth-panel { display: grid; place-items: center; padding: 2rem; background: var(--page); }
 .auth-card {
-    width: min(430px, 100%); background: var(--surface); border: 1px solid var(--line);
+    width: min(430px, 100%); background: var(--surface); color: var(--ink); border: 1px solid var(--line);
     border-radius: 24px; padding: 2.3rem; box-shadow: var(--shadow);
 }
-.auth-card-head h2 { margin: .4rem 0 .4rem; font-size: 1.75rem; letter-spacing: -.03em; }
+.auth-card-head h2 { margin: .4rem 0 .4rem; font-size: 1.75rem; letter-spacing: -.03em; color: var(--ink); }
 .auth-card-head p { margin: 0 0 1.4rem; color: var(--muted); font-size: .9rem; }
+.auth-check span { color: var(--ink); }
+.profile-page h1, .profile-page h2, .profile-page a { color: var(--ink); }
+.profile-page .danger-heading { color: #ef4444; }
+:root[data-theme="dark"] .profile-page .danger-heading { color: #f87171; }
 .password-wrap { position: relative; }
 .password-wrap input { padding-right: 2.8rem; }
 .password-toggle-btn {

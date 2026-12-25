@@ -34,7 +34,7 @@
     @if($isOwner)
         {{-- Ek özellik #47: Hesabımı sil --}}
         <section class="content-card" style="margin-top:2rem;border-color:#fca5a5;">
-            <h2 style="margin-top:0;color:#b91c1c;"><i class="bi bi-exclamation-triangle"></i> Hesabımı Kalıcı Olarak Sil</h2>
+            <h2 class="danger-heading" style="margin-top:0;"><i class="bi bi-exclamation-triangle"></i> Hesabımı Kalıcı Olarak Sil</h2>
             <p style="color:var(--muted);font-size:.92rem;">Bu işlem geri alınamaz. Hesabınız, okuma listeniz ve ilişkili kayıtlarınız kalıcı olarak kaldırılır. Öncesinde yukarıdan verilerinizi JSON olarak indirebilirsiniz.</p>
             <form method="POST" action="{{ route('profile.destroy') }}" style="max-width:420px;" onsubmit="return confirm('Hesabınızı kalıcı olarak silmek istediğinize emin misiniz?');">
                 @csrf
