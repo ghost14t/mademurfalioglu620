@@ -98,6 +98,7 @@ Temel proje incelenerek tespit edilen ve projemizde korunan tüm özellikler:
 | **46** | F. Yönetim | KVKK çerez onay bandı ve aydınlatma metni | 1 | Alt kısımda onay bandı + `/kvkk` aydınlatma metni sayfası. |
 | **47** | F. Yönetim | Hesabımı sil / verilerimi indir | 2 | `/profilim` üzerinden JSON veri indirme ve şifre doğrulamalı kalıcı hesap silme. |
 | **49** | G. Teknik | RSS beslemesi | 1 | `/rss.xml` adresinde standart RSS 2.0 XML akışı. |
+| **50** | G. Teknik | PWA (ana ekrana ekleme, çevrimdışı okuma) | 3 | `public/manifest.json` + `public/sw.js` Service Worker önbellekleme ve push desteği. |
 | **51** | G. Teknik | REST API ve API dokümanı | 3 | `/api/v1/blogs`, `/api/v1/blogs/{slug}`, `/api/v1/categories`, `/api/v1/stats` ve `/api-dokumani`. |
 | **53** | G. Teknik | Sosyal medyada paylaşım butonları ve sayacı | 1 | WhatsApp, X, LinkedIn, Bağlantı Kopyala butonları ve veritabanında artan `shares_count`. |
 | **55** | G. Teknik | Projeyi GitHub'da yayınlama | 2 | Düzenli commit geçmişiyle https://github.com/ghost14t/mademurfalioglu620 adresinde yayınlandı. |

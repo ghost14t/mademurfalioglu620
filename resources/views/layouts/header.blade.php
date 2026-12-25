@@ -28,6 +28,8 @@
         <title>@yield('meta_title', trim($__env->yieldContent('title', $siteSettings->site_name)) . ' · ' . $siteSettings->site_name)</title>
         @stack('structured_data')
         <link rel="icon" type="image/svg+xml" href="{{ asset('images/pusula-logo.svg') }}" />
+        <link rel="manifest" href="{{ asset('manifest.json') }}" />
+        <meta name="theme-color" content="#0071e3" />
         <script src="{{ asset('js/theme.js') }}"></script>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

@@ -1,0 +1,18 @@
+{
+  "name": "Pusula Gezi · Tatil ve Rota Rehberi",
+  "short_name": "Pusula Gezi",
+  "description": "Türkiye ve dünyadan denenmiş tatil ve gezi rotaları, bütçe planları ve yerel keşifler.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0071e3",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "/images/pusula-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

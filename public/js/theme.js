@@ -109,7 +109,20 @@
             } catch (e) {}
         }
 
-        // 5) Tarayıcı Push Bildirimi İzni + Masaüstü Bildirimi
+        // 5) Service Worker (PWA #50) + Tarayıcı Push Bildirimi İzni (Z2)
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('/sw.js').catch(function () {});
+        }
+        function showBrowserPush(title, body, url) {
+            var opts = { body: body || '', icon: '/images/pusula-logo.svg', data: { url: url || '/' } };
+            if ('serviceWorker' in navigator) {
+                navigator.serviceWorker.ready.then(function (reg) {
+                    reg.showNotification(title, opts);
+                }).catch(function () { new Notification(title, opts); });
+            } else {
+                new Notification(title, opts);
+            }
+        }
         var pushBtn = document.getElementById('enable-push-btn');
         if (pushBtn && 'Notification' in window) {
             function syncPushBtn() {
@@ -123,15 +136,11 @@
                 Notification.requestPermission().then(function (perm) {
                     syncPushBtn();
                     if (perm === 'granted') {
-                        new Notification('Pusula Gezi', {
-                            body: 'Tarayıcı bildirimleri açıldı! Yeni gezi rotaları yayınlandığında haber vereceğiz.',
-                            icon: '/images/pusula-logo.svg'
-                        });
+                        showBrowserPush('Pusula Gezi', 'Tarayıcı push bildirimleri açıldı! Yeni tatil rotaları yayınlandığında haber vereceğiz.', '/');
                     }
                 });
             });
 
-            // Aktif web duyuru bandı varsa ve daha önce tarayıcı bildirimi gösterilmediyse göster
             var notice = document.querySelector('.web-notice-banner[data-banner-id]');
             if (notice && Notification.permission === 'granted') {
                 var bid = 'pusula-pushed-' + notice.dataset.bannerId;
@@ -139,7 +148,8 @@
                     if (!window.localStorage.getItem(bid)) {
                         var t = notice.querySelector('strong')?.textContent || 'Pusula Gezi Duyuru';
                         var m = notice.querySelector('span')?.textContent || '';
-                        new Notification(t, { body: m, icon: '/images/pusula-logo.svg' });
+                        var u = notice.querySelector('a')?.getAttribute('href') || '/';
+                        showBrowserPush(t, m, u);
                         window.localStorage.setItem(bid, '1');
                     }
                 } catch (e) {}
