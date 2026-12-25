@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1a2954"/><stop offset="55%" stop-color="#c75b5c"/><stop offset="100%" stop-color="#f7b267"/></linearGradient><linearGradient id="waterGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1ca3c4"/><stop offset="100%" stop-color="#0b3c5d"/></linearGradient></defs><rect width="1200" height="750" fill="url(#skyGrad)"/><circle cx="600" cy="390" r="167.2" fill="#fff0b8" opacity="0.16"/><circle cx="600" cy="390" r="88" fill="#fff0b8" opacity="0.92"/>
+            <rect x="0" y="455" width="1200" height="295" fill="#1c3b63"/>
+            <ellipse cx="600" cy="510" rx="190" ry="18" fill="#f7b267" opacity="0.45"/>
+            <path d="M0 455 Q240 390 480 455 L480 510 L0 510 Z" fill="#222638"/>
+            <g stroke="#f5f5f7" stroke-width="5" stroke-linecap="round">
+                <line x1="220" y1="430" x2="220" y2="260"/><line x1="220" y1="260" x2="220" y2="185"/><line x1="220" y1="260" x2="282" y2="296"/><line x1="220" y1="260" x2="158" y2="296"/>
+                <line x1="360" y1="445" x2="360" y2="305"/><line x1="360" y1="305" x2="360" y2="245"/><line x1="360" y1="305" x2="412" y2="335"/><line x1="360" y1="305" x2="308" y2="335"/>
+            </g></svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0f172a"/><stop offset="55%" stop-color="#1e3a5f"/><stop offset="100%" stop-color="#3b82f6"/></linearGradient><linearGradient id="waterGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1ca3c4"/><stop offset="100%" stop-color="#0b3c5d"/></linearGradient></defs><rect width="1200" height="750" fill="url(#skyGrad)"/><circle cx="940" cy="170" r="106.4" fill="#dbeafe" opacity="0.16"/><circle cx="940" cy="170" r="56" fill="#dbeafe" opacity="0.92"/>
+            <path d="M0 520 Q300 420 600 495 T1200 460 L1200 750 L0 750 Z" fill="#111827"/>
+            <g transform="translate(470,190)">
+                <rect x="20" y="45" width="220" height="290" rx="54" fill="#2563eb"/>
+                <rect x="46" y="175" width="168" height="120" rx="24" fill="#1d4ed8"/>
+                <rect x="85" y="10" width="90" height="45" rx="22" fill="none" stroke="#93c5fd" stroke-width="14"/>
+                <line x1="65" y1="210" x2="195" y2="210" stroke="#93c5fd" stroke-width="6" stroke-linecap="round"/>
+                <circle cx="130" cy="115" r="28" fill="#0f172a" stroke="#ffffff" stroke-width="4"/>
+                <polygon points="130,96 138,115 130,111 122,115" fill="#60a5fa"/>
+                <polygon points="130,134 122,115 130,119 138,115" fill="#ffffff"/>
+            </g></svg>

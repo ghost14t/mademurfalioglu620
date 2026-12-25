@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2b1d2e"/><stop offset="55%" stop-color="#9c4a35"/><stop offset="100%" stop-color="#f2b866"/></linearGradient><linearGradient id="waterGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1ca3c4"/><stop offset="100%" stop-color="#0b3c5d"/></linearGradient></defs><rect width="1200" height="750" fill="url(#skyGrad)"/><circle cx="290" cy="220" r="140.6" fill="#ffebba" opacity="0.16"/><circle cx="290" cy="220" r="74" fill="#ffebba" opacity="0.92"/>
+            <path d="M0 560 Q600 500 1200 560 L1200 750 L0 750 Z" fill="#8f5b3c"/>
+            <g fill="#c9935b" stroke="#6e4226" stroke-width="2">
+                <rect x="120" y="390" width="180" height="170"/><rect x="280" y="340" width="210" height="220"/><rect x="470" y="290" width="240" height="270"/><rect x="690" y="350" width="220" height="210"/><rect x="890" y="400" width="190" height="160"/>
+            </g>
+            <path d="M560 290 A45 45 0 0 1 650 290 Z" fill="#b37a43"/>
+            <rect x="750" y="200" width="24" height="150" fill="#b37a43"/>
+            <polygon points="750,200 762,165 774,200" fill="#8f5b3c"/>
+            <g fill="#422618"><rect x="160" y="430" width="32" height="46" rx="16"/><rect x="330" y="385" width="36" height="54" rx="18"/><rect x="520" y="340" width="40" height="60" rx="20"/><rect x="595" y="340" width="40" height="60" rx="20"/><rect x="735" y="400" width="36" height="52" rx="18"/></g></svg>

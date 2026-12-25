@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2b1810"/><stop offset="55%" stop-color="#8c3b1b"/><stop offset="100%" stop-color="#e69f4c"/></linearGradient><linearGradient id="waterGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1ca3c4"/><stop offset="100%" stop-color="#0b3c5d"/></linearGradient></defs><rect width="1200" height="750" fill="url(#skyGrad)"/><circle cx="600" cy="375" r="418" fill="#d4822a" opacity="0.16"/><circle cx="600" cy="375" r="220" fill="#d4822a" opacity="0.92"/>
+            <circle cx="600" cy="395" r="240" fill="#4a2414" stroke="#f2b866" stroke-width="8"/>
+            <circle cx="600" cy="395" r="205" fill="#70351a" stroke="#e09a43" stroke-width="3" stroke-dasharray="10 8"/>
+            <g fill="#e8b85b" stroke="#8a4c17" stroke-width="3">
+                <polygon points="600,225 680,305 600,385 520,305"/>
+                <polygon points="695,315 775,395 695,475 615,395"/>
+                <polygon points="505,315 585,395 505,475 425,395"/>
+                <polygon points="600,405 680,485 600,565 520,485"/>
+            </g>
+            <g fill="#5c8a2f">
+                <circle cx="600" cy="305" r="22"/><circle cx="695" cy="395" r="22"/><circle cx="505" cy="395" r="22"/><circle cx="600" cy="485" r="22"/>
+            </g></svg>
