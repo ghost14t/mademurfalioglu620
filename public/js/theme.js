@@ -295,4 +295,80 @@ document.addEventListener('DOMContentLoaded', function () {
             });
         });
     }
+
+    // 8) Site-Geneli Otomatik Staggered Reveal (Tüm iç sayfalardaki kartlar, satırlar, yan paneller)
+    var autoTargets = document.querySelectorAll('.blog-row, .sidebar-panel, .value-card, .notif-card, .travel-info-card, .about-showcase, .contact-info-card, .comment-card');
+    if (autoTargets.length && !reducedMotion && 'IntersectionObserver' in window) {
+        var autoObs = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-revealed');
+                    autoObs.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
+        autoTargets.forEach(function (el, idx) {
+            if (!el.hasAttribute('data-reveal')) {
+                el.setAttribute('data-reveal', '');
+                el.style.transitionDelay = Math.min((idx % 6) * 55, 240) + 'ms';
+                autoObs.observe(el);
+            }
+        });
+    }
+
+    // 9) Buton Tıklama Ripple & Micro-Pop Efekti
+    if (!reducedMotion) {
+        document.addEventListener('click', function (e) {
+            var target = e.target.closest('.button, .tool-btn');
+            if (!target) return;
+            var rect = target.getBoundingClientRect();
+            var ripple = document.createElement('span');
+            ripple.className = 'btn-ripple';
+            var size = Math.max(rect.width, rect.height);
+            ripple.style.width = ripple.style.height = size + 'px';
+            ripple.style.left = (e.clientX - rect.left - size / 2) + 'px';
+            ripple.style.top = (e.clientY - rect.top - size / 2) + 'px';
+            target.appendChild(ripple);
+            setTimeout(function () { ripple.remove(); }, 600);
+            if (target.id === 'bookmark-btn' || target.classList.contains('js-share')) {
+                target.classList.remove('is-popping');
+                void target.offsetWidth;
+                target.classList.add('is-popping');
+            }
+        });
+    }
+
+    // 10) Yüzen "Yukarı Çık" Dairesel İlerleme Butonu
+    var btt = document.getElementById('back-to-top');
+    if (btt) {
+        var ring = btt.querySelector('circle');
+        var circumference = 125.66;
+        function updateBtt() {
+            var scrollTop = window.scrollY || document.documentElement.scrollTop;
+            var docH = document.documentElement.scrollHeight - window.innerHeight;
+            var pct = docH > 0 ? Math.min(1, Math.max(0, scrollTop / docH)) : 0;
+            btt.classList.toggle('is-visible', scrollTop > 320);
+            if (ring) ring.style.strokeDashoffset = (circumference * (1 - pct)).toFixed(2);
+        }
+        window.addEventListener('scroll', updateBtt, { passive: true });
+        updateBtt();
+        btt.addEventListener('click', function () {
+            window.scrollTo({ top: 0, behavior: reducedMotion ? 'auto' : 'smooth' });
+        });
+    }
+
+    // 11) Blog Detay TOC Aktif Başlık Takibi
+    var tocLinks = document.querySelectorAll('#article-toc-list a');
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+        var tocObs = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                    tocLinks.forEach(function (a) {
+                        a.classList.toggle('is-active', a.getAttribute('href') === '#' + entry.target.id);
+                    });
+                }
+            });
+        }, { rootMargin: '-90px 0px -65% 0px' });
+        document.querySelectorAll('#article-body h2, #article-body h3').forEach(function (h) { tocObs.observe(h); });
+    }
 });

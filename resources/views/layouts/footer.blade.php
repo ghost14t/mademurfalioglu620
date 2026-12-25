@@ -18,6 +18,12 @@
             </div>
         </footer>
 
+        {{-- Yüzen "Yukarı Çık" Dairesel İlerleme Butonu --}}
+        <button id="back-to-top" class="back-to-top" type="button" aria-label="Yukarı çık" title="Yukarı çık">
+            <svg viewBox="0 0 46 46" aria-hidden="true"><circle cx="23" cy="23" r="20" stroke-dasharray="125.66" stroke-dashoffset="125.66"></circle></svg>
+            <i class="bi bi-arrow-up"></i>
+        </button>
+
         {{-- Ek özellik #46: KVKK Çerez Onay Bandı --}}
         <div id="kvkk-banner" class="kvkk-banner" role="dialog" aria-label="Çerez ve KVKK bilgilendirmesi">
             <span>

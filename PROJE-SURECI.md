@@ -100,7 +100,9 @@ Temel proje incelenerek tespit edilen ve projemizde korunan tüm özellikler:
 | **49** | G. Teknik | RSS beslemesi | 1 | `/rss.xml` adresinde standart RSS 2.0 XML akışı. |
 | **51** | G. Teknik | REST API ve API dokümanı | 3 | `/api/v1/blogs`, `/api/v1/blogs/{slug}`, `/api/v1/categories`, `/api/v1/stats` ve `/api-dokumani`. |
 | **53** | G. Teknik | Sosyal medyada paylaşım butonları ve sayacı | 1 | WhatsApp, X, LinkedIn, Bağlantı Kopyala butonları ve veritabanında artan `shares_count`. |
-| **56** | G. Teknik | Otomatik testler (Feature test) | 3 | `tests/Feature/PusulaGeziTest.php` içinde tüm ana akışları doğrulayan PHPUnit testleri. |
+| **55** | G. Teknik | Projeyi GitHub'da yayınlama | 2 | Düzenli commit geçmişiyle https://github.com/ghost14t/mademurfalioglu620 adresinde yayınlandı. |
+| **56** | G. Teknik | Otomatik testler (Feature test) | 3 | `tests/Feature/PusulaGeziTest.php` içinde 9 kapsamlı PHPUnit testi (`php artisan test` 9/9). |
+| **58** | G. Teknik | Erişilebilirlik | 2 | Skip-link, ARIA etiketleri, yüksek kontrastlı temalar ve `prefers-reduced-motion` desteği. |
 
 ### Kendi Eklediğim Özellikler (H Bölümü)
 

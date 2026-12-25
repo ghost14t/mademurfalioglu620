@@ -815,6 +815,103 @@ pre code { background: transparent; color: inherit; padding: 0; }
 .kvkk-banner.is-visible { display: flex; }
 .kvkk-banner a { color: #2997ff; font-weight: 600; }
 
+/* ==========================================================================
+   SITE-GENELİ İLERİ ANİMASYON & EFEKT MOTORU (Tüm Sayfalar)
+   ========================================================================== */
+/* Sayfa giriş animasyonu */
+@keyframes pageEnter {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+main#main-content { animation: pageEnter .55s var(--ease-apple) both; }
+
+/* Üst gezinme link alt çizgi kayması */
+.nav-links a::before {
+    content: ''; position: absolute; left: 0; right: 0; bottom: -6px; height: 2px;
+    border-radius: 99px; background: var(--accent);
+    transform: scaleX(0); transform-origin: right;
+    transition: transform .32s var(--ease-apple);
+}
+.nav-links a:hover::before { transform: scaleX(1); transform-origin: left; }
+.nav-links a.is-active::before { display: none; }
+
+/* Sayfa içi kartlara, satırlara, yan panellere ve yorumlara otomatik akıcı efektler */
+.blog-row, .sidebar-panel, .content-card, .travel-info-card, .value-card,
+.notif-card, .comment-card, .profile-comment-card, .about-showcase, .contact-info-card {
+    transition: transform .35s var(--ease-apple), box-shadow .35s var(--ease-apple), border-color .28s ease, opacity .65s var(--ease-apple);
+}
+.sidebar-panel:hover, .content-card:hover, .notif-card:hover, .travel-info-card:hover {
+    border-color: color-mix(in srgb, var(--accent) 38%, var(--line));
+    box-shadow: 0 14px 36px rgba(0, 0, 0, .06);
+}
+.travel-info-item {
+    padding: .35rem .5rem; border-radius: 10px;
+    transition: background-color .22s ease, transform .25s var(--ease-apple);
+}
+.travel-info-item:hover { background: var(--surface); transform: translateY(-2px); }
+
+/* Etiket bulutu yay efektli hover */
+.tag-cloud a, .post-tags a {
+    transition: transform .25s var(--ease-apple), background-color .2s ease, color .2s ease, box-shadow .2s ease;
+}
+.tag-cloud a:hover, .post-tags a:hover { transform: translateY(-2px) scale(1.04); box-shadow: 0 6px 14px var(--accent-soft); }
+
+/* Buton tıklama dalga efekti (Ripple) & Nabız (Pulse) */
+.button, .tool-btn { position: relative; overflow: hidden; }
+.btn-ripple {
+    position: absolute; border-radius: 50%; pointer-events: none;
+    background: rgba(255, 255, 255, .38);
+    transform: scale(0); animation: rippleBurst .55s var(--ease-apple) forwards;
+}
+@keyframes rippleBurst { to { transform: scale(3.2); opacity: 0; } }
+@keyframes microPop {
+    0% { transform: scale(1); }
+    45% { transform: scale(1.12); }
+    100% { transform: scale(1); }
+}
+.is-popping { animation: microPop .36s var(--ease-apple); }
+
+/* Auth sayfası sol panel yaşayan ışık hareketi */
+.auth-visual { position: relative; overflow: hidden; }
+.auth-visual::before {
+    content: ''; position: absolute; width: 440px; height: 440px; border-radius: 50%;
+    top: -120px; left: -100px; pointer-events: none;
+    background: radial-gradient(circle, rgba(41, 151, 255, .28), transparent 68%);
+    animation: ambientFloat 9s ease-in-out infinite alternate;
+}
+.auth-visual::after {
+    content: ''; position: absolute; width: 360px; height: 360px; border-radius: 50%;
+    bottom: -110px; right: -80px; pointer-events: none;
+    background: radial-gradient(circle, rgba(90, 200, 250, .18), transparent 70%);
+    animation: ambientFloat 11s ease-in-out infinite alternate-reverse;
+}
+.auth-visual > * { position: relative; z-index: 2; }
+.auth-card { animation: appleFadeUp .75s var(--ease-apple) both; }
+@keyframes ambientFloat {
+    from { transform: translate(0, 0) scale(1); }
+    to   { transform: translate(35px, 28px) scale(1.12); }
+}
+
+/* Yüzen "Yukarı Çık" Dairesel İlerleme Butonu */
+.back-to-top {
+    position: fixed; right: 24px; bottom: 26px; z-index: 75;
+    width: 46px; height: 46px; border-radius: 50%; border: 1px solid var(--line);
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    backdrop-filter: blur(14px); color: var(--ink);
+    display: grid; place-items: center; cursor: pointer;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .12);
+    opacity: 0; pointer-events: none; transform: translateY(16px) scale(.9);
+    transition: opacity .3s ease, transform .35s var(--ease-apple), border-color .2s, color .2s;
+}
+.back-to-top.is-visible { opacity: 1; pointer-events: auto; transform: translateY(0) scale(1); }
+.back-to-top:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-3px) scale(1.04); }
+.back-to-top svg { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); }
+.back-to-top circle { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linecap: round; transition: stroke-dashoffset .1s linear; }
+.back-to-top i { position: relative; z-index: 2; font-size: 1.05rem; }
+
+/* TOC aktif başlık vurgusu */
+.article-toc a.is-active { color: var(--accent); font-weight: 700; }
+
 /* Responsive */
 @media (max-width: 1024px) {
     .bento-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
